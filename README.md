@@ -24,7 +24,7 @@ A modern, animated portfolio website built with Next.js, React, and Tailwind CSS
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/HarshPrajapati564/Harsh-Portfolio
 cd harsh-prajapati-portfolio
 ```
 
