@@ -18,13 +18,14 @@ export default function Education() {
       { threshold: 0.2 }
     );
 
-    if (sectionRef.current) {
-      observer.observe(sectionRef.current);
+    const currentRef = sectionRef.current;
+    if (currentRef) {
+      observer.observe(currentRef);
     }
 
     return () => {
-      if (sectionRef.current) {
-        observer.unobserve(sectionRef.current);
+      if (currentRef) {
+        observer.unobserve(currentRef);
       }
     };
   }, []);
@@ -177,7 +178,7 @@ export default function Education() {
             I believe in staying updated with the latest technologies and best practices. My
             education in Mathematics has given me strong analytical skills, while my diploma in
             Web Design provided the foundation for my frontend development career. Combined with
-            3+ years of hands-on experience at Edutor App, I've developed a comprehensive skill
+            3+ years of hands-on experience at Edutor App, I&apos;ve developed a comprehensive skill
             set that allows me to tackle complex challenges and deliver high-quality solutions.
           </p>
         </motion.div>

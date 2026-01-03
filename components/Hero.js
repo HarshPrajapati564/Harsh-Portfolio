@@ -77,7 +77,7 @@ export default function Hero() {
             className="text-5xl md:text-7xl font-bold mb-6 leading-tight"
           >
             <span className="block text-gray-900 dark:text-white">
-              Hi, I'm <span className="gradient-text">Harsh Prajapati</span>
+              Hi, I&apos;m <span className="gradient-text">Harsh Prajapati</span>
             </span>
             <span className="block text-3xl md:text-5xl mt-4 text-gray-700 dark:text-gray-300">
               Frontend Developer

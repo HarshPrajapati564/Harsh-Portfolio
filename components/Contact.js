@@ -31,13 +31,14 @@ export default function Contact() {
       { threshold: 0.2 }
     );
 
-    if (sectionRef.current) {
-      observer.observe(sectionRef.current);
+    const currentRef = sectionRef.current;
+    if (currentRef) {
+      observer.observe(currentRef);
     }
 
     return () => {
-      if (sectionRef.current) {
-        observer.unobserve(sectionRef.current);
+      if (currentRef) {
+        observer.unobserve(currentRef);
       }
     };
   }, []);
@@ -134,7 +135,7 @@ export default function Contact() {
             Get In <span className="gradient-text">Touch</span>
           </h2>
           <p className="text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-            Let's discuss how we can work together to build something amazing
+            Let&apos;s discuss how we can work together to build something amazing
           </p>
         </motion.div>
 
@@ -148,13 +149,13 @@ export default function Contact() {
           >
             <div>
               <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
-                Let's Connect
+                Let&apos;s Connect
               </h3>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-8">
-                I'm always open to discussing new projects, creative ideas, or
-                opportunities to be part of your vision. Whether you're a
+                I&apos;m always open to discussing new projects, creative ideas, or
+                opportunities to be part of your vision. Whether you&apos;re a
                 startup looking to build your MVP or an established company
-                seeking to enhance your digital presence, let's talk!
+                seeking to enhance your digital presence, let&apos;s talk!
               </p>
             </div>
 

@@ -18,13 +18,14 @@ export default function About() {
       { threshold: 0.2 }
     );
 
-    if (sectionRef.current) {
-      observer.observe(sectionRef.current);
+    const currentRef = sectionRef.current;
+    if (currentRef) {
+      observer.observe(currentRef);
     }
 
     return () => {
-      if (sectionRef.current) {
-        observer.unobserve(sectionRef.current);
+      if (currentRef) {
+        observer.unobserve(currentRef);
       }
     };
   }, []);
@@ -88,7 +89,7 @@ export default function About() {
               Building Digital Experiences That Matter
             </h3>
             <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              I'm a frontend developer with <strong>3 years and 1 month</strong> of experience,
+              I&apos;m a frontend developer with <strong>3 years and 1 month</strong> of experience,
               currently working at <strong>Edutor App</strong>, a fast-growing startup. My journey
               has been a perfect blend of design thinking and technical execution.
             </p>
@@ -99,7 +100,7 @@ export default function About() {
               user-centered design and data-driven decisions.
             </p>
             <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              For the past <strong>1 year and 6 months</strong>, I've been fully involved in the
+              For the past <strong>1 year and 6 months</strong>, I&apos;ve been fully involved in the
               technical development team, building scalable React applications, optimizing
               performance, and implementing best practices in modern web development.
             </p>
@@ -154,8 +155,8 @@ export default function About() {
           </h3>
           <p className="text-lg md:text-xl leading-relaxed opacity-90">
             I believe in writing clean, maintainable code that solves real problems. Every project
-            is an opportunity to learn, grow, and create something meaningful. Whether it's
-            optimizing performance, improving accessibility, or crafting pixel-perfect UIs, I'm
+            is an opportunity to learn, grow, and create something meaningful. Whether it&apos;s
+            optimizing performance, improving accessibility, or crafting pixel-perfect UIs, I&apos;m
             passionate about delivering excellence in every line of code.
           </p>
         </motion.div>
