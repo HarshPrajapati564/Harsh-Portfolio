@@ -176,7 +176,7 @@ export default function Contact() {
               className="inline-block px-4 py-2 rounded-full bg-primary-100 dark:bg-primary-900/30 text-primary-700 dark:text-primary-300 text-sm font-semibold mb-6"
               whileHover={{ scale: 1.05 }}
             >
-              Let's Connect
+              Let&apos;s Connect
             </motion.span>
             <h2 className="text-4xl sm:text-5xl md:text-6xl font-extrabold mb-6 text-gray-900 dark:text-white">
               Get In <span className="gradient-text">Touch</span>
@@ -213,10 +213,14 @@ export default function Contact() {
                     onClick={!info.link ? (e) => e.preventDefault() : undefined}
                     initial={{ opacity: 0, x: -20 }}
                     animate={isVisible ? { opacity: 1, x: 0 } : {}}
-                    transition={{ delay: 0.3 + index * 0.1 }}
                     className="modern-card group flex items-start gap-4 p-6 bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 shadow-lg hover:shadow-xl relative overflow-hidden"
                     whileHover={{ y: -3, scale: 1.01 }}
-                    transition={{ type: "spring", stiffness: 400, damping: 17 }}
+                    transition={{
+                      delay: 0.3 + index * 0.1,
+                      type: "spring",
+                      stiffness: 400,
+                      damping: 17,
+                    }}
                     onMouseEnter={() => setIsHovered(index)}
                     onMouseLeave={() => setIsHovered(null)}
                   >
@@ -257,13 +261,17 @@ export default function Contact() {
                       rel="noopener noreferrer"
                       initial={{ opacity: 0, scale: 0.8 }}
                       animate={isVisible ? { opacity: 1, scale: 1 } : {}}
-                      transition={{ delay: 0.6 + index * 0.1 }}
-                    className={`p-4 bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl shadow-lg hover:shadow-xl transition-all duration-200`}
-                    whileHover={{ scale: 1.1, y: -3, rotate: 5 }}
-                    whileTap={{ scale: 0.95 }}
-                    transition={{ type: "spring", stiffness: 400, damping: 17 }}
-                    aria-label={social.label}
-                  >
+                      className={`p-4 bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl shadow-lg hover:shadow-xl transition-all duration-200`}
+                      whileHover={{ scale: 1.1, y: -3, rotate: 5 }}
+                      whileTap={{ scale: 0.95 }}
+                      transition={{
+                        delay: 0.6 + index * 0.1,
+                        type: "spring",
+                        stiffness: 400,
+                        damping: 17,
+                      }}
+                      aria-label={social.label}
+                    >
                       <div className={`p-2 rounded-lg bg-gradient-to-r ${social.gradient}`}>
                         <social.icon className="w-6 h-6 text-white" />
                       </div>
