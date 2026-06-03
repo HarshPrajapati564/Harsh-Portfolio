@@ -4,22 +4,20 @@ import Footer from "../components/Footer";
 import "../styles/globals.css";
 
 export const metadata = {
-  title: "Harsh Prajapati - Frontend Developer Portfolio",
+  title: "Harsh Prajapati - Full Stack Developer",
   description:
-    "Portfolio of Harsh Prajapati, a frontend developer with 3+ years of experience specializing in React.js, Next.js, and modern web technologies. Currently working at Edutor App.",
+    "Portfolio of Harsh Prajapati — Full Stack Developer at Geminex Technologies. React, Next.js, and production web apps.",
   keywords: [
-    "frontend developer",
+    "full stack developer",
     "react developer",
     "next.js",
-    "web developer",
-    "portfolio",
     "harsh prajapati",
+    "portfolio",
   ],
   authors: [{ name: "Harsh Prajapati" }],
   openGraph: {
-    title: "Harsh Prajapati - Frontend Developer",
-    description:
-      "Portfolio of Harsh Prajapati, a frontend developer with 3+ years of experience.",
+    title: "Harsh Prajapati - Full Stack Developer",
+    description: "Full Stack Developer portfolio — React, Next.js, live projects.",
     type: "website",
   },
   icons: {
@@ -30,11 +28,11 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className="bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors">
+    <html lang="en" className="dark" suppressHydrationWarning>
+      <body className="bg-[#050505] text-[#f0f0f0] antialiased">
         <Providers>
           <Navbar />
-          <main>{children}</main>
+          {children}
           <Footer />
         </Providers>
       </body>
